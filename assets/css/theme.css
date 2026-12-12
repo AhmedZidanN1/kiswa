@@ -1,1 +1,3 @@
-:root{--bg:#0b0d0f;--fg:#f2f3ee;--card:#141719;--line:rgba(255,255,255,.12);--muted:#b8bcb9;--accent:#d7f24b;--glow:rgba(215,242,75,.12);--glow2:rgba(215,242,75,.18);}
+:root{--bg:#08090a;--bg2:#101214;--fg:#f2f5f7;--card:#121517;--line:rgba(255,255,255,.10);--muted:#a5b0b8;--accent:#d7f24b;--accent2:#eaffa0;--glow:#d7f24b24;--glow2:#d7f24b3d;--radius:2px;--font:"Readex Pro",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;--font-head:"Readex Pro","Readex Pro",system-ui,Tahoma,sans-serif}
+body{font-family:var(--font);line-height:1.75}
+h1,h2,h3,h4,.brand,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:-.01em}
