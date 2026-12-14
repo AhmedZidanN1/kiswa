@@ -550,6 +550,25 @@
    "mode": "hybrid",
    "slug": "prayer-set-women",
    "alt": "طقم صلاة نسائي — ملابس نسائية من متجر kiswa"
+  },
+  {
+   "name": "بنطلون واسع القصة",
+   "cat": "pants",
+   "sub": "بناطيل",
+   "price_egp": 1528,
+   "price_usd": 28.16,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/wide-leg-trousers.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "بنطلون واسع القصة بخامة قطنية وخصر مطاطي وجيوب جانبية",
+   "mode": "hybrid",
+   "slug": "wide-leg-trousers",
+   "alt": "بنطلون واسع القصة — بناطيل من متجر kiswa"
   }
  ],
  "hero": [
